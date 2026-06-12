@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Detach Active Tab",
+  "version": "1.0.0",
+  "description": "Moves the active tab into a new focused window via keyboard shortcut.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "detach-active-tab": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Detach active tab into a new window"
+    },
+    "detach-active-tab-left": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Left"
+      },
+      "description": "Detach active tab and place the new window on the left"
+    },
+    "detach-active-tab-right": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Right"
+      },
+      "description": "Detach active tab and place the new window on the right"
+    },
+    "detach-active-tab-up": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Up"
+      },
+      "description": "Detach active tab and maximize the new window"
+    }
+  }
+}
